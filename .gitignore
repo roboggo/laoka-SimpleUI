@@ -1,0 +1,5 @@
+dist/
+dist-v*/
+device-backups/
+__pycache__/
+.DS_Store
